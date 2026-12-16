@@ -1,6 +1,6 @@
 # Welcome to my Profile!
 
-Manager, IT, Business Systems & AI at [Wexel Art](https://wexelart.com) in Austin, TX. I build and run the systems behind our operations, from order routing to AI customer service.
+I currently work as the Manager, IT, Business Systems & AI at [Wexel Art](https://wexelart.com) in Austin, TX. I build and run the systems behind our operations, from order routing to AI customer service.
 
 ### What I work on
 - **Internal operations app**: Node.js, TypeScript, React and SQLite. It handles order routing, production queues, shipping-cost reporting and inventory purchasing.
