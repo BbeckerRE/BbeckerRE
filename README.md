@@ -1,4 +1,4 @@
-# Hi, I'm Bradley 👋
+# Welcome to my Profile!
 
 Manager, IT, Business Systems & AI at [Wexel Art](https://wexelart.com) in Austin, TX. I build and run the systems behind our operations, from order routing to AI customer service.
 
