@@ -9,9 +9,8 @@ I currently work as the Manager, IT, Business Systems & AI at [Wexel Art](https:
 - **IT and security**: email authentication, access controls and the infrastructure the team relies on every day.
 - **Homelab**: Raspberry Pis, self-hosted services, uptime monitoring and Cloudflare Tunnels.
 
-### Learning
-Backend Development | Python | Go
-
 ### Tools I use
 TypeScript · Node.js · React · SQLite · PM2 · Git · Docker
 
+### Learning
+Backend Development | Python | Go
